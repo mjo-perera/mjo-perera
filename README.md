@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi there! 👋 I'm Oshali Perera
 
-<!--
-**mjo-perera/mjo-perera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Foundation Student at NSBM Green University  
+☁️ Aspiring Cloud Engineer  
+💻 Interested in Programming, Networking and Cloud Technologies
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I'm currently studying at NSBM Green University.
+- I'm building my knowledge in Computer Science and IT.
+- I'm interested in Cloud Engineering and modern technologies.
+- I'm learning programming, web development and networking.
+- My goal is to develop practical skills and work in the technology industry.
+
+## 📚 Currently Learning
+
+- HTML & CSS
+- C Programming
+- Computer Networking
+- Computer Technology
+- ICT Project Management
+- Git and GitHub
+
+## 🛠️ Tools and Technologies
+
+- Visual Studio Code
+- Oracle VM VirtualBox
+- Hack The Box
+- Unity Hub
+- GitHub
+
+## 🎯 My Learning Goals
+
+- Learn Linux and its commands.
+- Improve my programming skills.
+- Build personal and university projects.
+- Learn Python.
+- Explore AWS and Cloud Computing.
+- Develop practical Cloud Engineering skills.
+
+## 🚀 My Projects
+
+My projects and practical work will be added here as I continue learning.
+
+## 📫 Connect With Me
+
+- GitHub: [@mjo-perera](https://github.com/mjo-perera)
+
+---
+
+⭐ Thanks for visiting my profile!
